@@ -23,7 +23,9 @@ jobs:
         run: python mira_bot.py
       - name: Save State
         run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "MIRA Bot"
-          git add mira_state.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "update state" && git push)
+          if [ -f mira_state.json ]; then
+            git config --local user.email "action@github.com"
+            git config --local user.name "MIRA Bot"
+            git add mira_state.json
+            git diff --quiet && git diff --staged --quiet || (git commit -m "update state" && git push)
+          fi
