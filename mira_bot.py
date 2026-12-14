@@ -170,11 +170,11 @@ def judge_and_trade():
     if sp > MAX_SP:
         print(f"スプレッド拡大のため見送り (SP:{sp:,.0f}円)")
         return
-
+   
     if ltp < e200:
-                send_discord(f"♡ミラ監視テスト中だよっ！200EMA下で待機中！(現在:{ltp:,.0f} / 200EMA:{e200:,.0f} / RSI:{rsi:.1f})")
-
+        send_discord(f"♡ミラ監視テスト中だよっ！200EMA下で待機中！(現在:{ltp:,.0f} / 200EMA:{e200:,.0f} / RSI:{rsi:.1f})")
         return
+
 
     # ロット計算（資金100万円想定・リスク%基準の簡易計算）
     sl_dist = max(atr * 1.5, 10000.0)
