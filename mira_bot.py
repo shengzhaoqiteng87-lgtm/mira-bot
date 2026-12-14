@@ -212,7 +212,8 @@ def judge_and_trade():
         )
         return
 
-    print(f"監視中(チャンス待ち): 現在:{ltp:,.0f} / 200EMA:{e200:,.0f} / RSI:{rsi:.1f}")
+        send_discord(f"♡ミラ監視テスト中だよっ！\n現在価格: **{ltp:,.0f}円** (200EMA:{e200:,.0f} / RSI:{rsi:.1f})")
+
 
 if __name__ == "__main__":
     judge_and_trade()
