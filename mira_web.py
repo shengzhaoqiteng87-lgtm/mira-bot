@@ -8,15 +8,23 @@ st.set_page_config(page_title="MIRA QUANT TERMINAL", page_icon="♡", layout="ce
 # ダークパープル＆ネオンピンクのカスタムUIデザイン
 st.markdown("""
 <style>
-.stApp { background-color: #13091f; color: #ffffff; }
+.stApp { background-color: #13091f; color: #ffffff !important; }
+header[data-testid="stHeader"] { background-color: #13091f !important; }
+[data-testid="stMetricLabel"] p { color: #e0aaff !important; font-weight: bold; }
+[data-testid="stMetricValue"] div { color: #ffffff !important; }
+.stButton > button {
+    background-color: #ff4d94 !important; color: #ffffff !important;
+    border: none !important; font-weight: bold !important; border-radius: 12px !important;
+}
 .mira-card {
     background: linear-gradient(135deg, #24123b 0%, #1a0b2e 100%);
     border: 2px solid #ff4d94; border-radius: 16px;
-    padding: 16px; margin-bottom: 16px; box-shadow: 0 4px 15px rgba(255, 77, 148, 0.2);
+    padding: 16px; margin-bottom: 16px; color: #ffffff !important;
+    box-shadow: 0 4px 15px rgba(255, 77, 148, 0.25);
 }
 .pos-card {
     background-color: #1f1035; border: 1px solid #00f5d4;
-    border-radius: 12px; padding: 12px; margin-bottom: 16px;
+    border-radius: 12px; padding: 12px; margin-bottom: 16px; color: #ffffff !important;
 }
 </style>
 """, unsafe_allow_html=True)
