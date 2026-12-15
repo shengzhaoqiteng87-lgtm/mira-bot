@@ -71,10 +71,14 @@ else:
 
 # ミラの画像があれば表示（chara_normal.png等をGitHubに置くと自動表示）
 col_img, col_msg = st.columns([1, 3])
+
 with col_img:
-    if os.path.exists("chara_normal.png"):
-        st.image("chara_normal.png", use_container_width=True)
+    if os.path.exists("IMG_0048.jpeg"):
+        st.image("IMG_0048.jpeg", use_container_width=True)
     else:
+        st.markdown("<div style='font-size:48px; text-align:center;'>🔮</div>", unsafe_allow_html=True)
+
+
         st.markdown("<div style='font-size:48px; text-align:center;'>🔮</div>", unsafe_allow_html=True)
 with col_msg:
     st.markdown(f"<div class='mira-card'><b>MIRA [{mood}]</b><br>{serif}</div>", unsafe_allow_html=True)
