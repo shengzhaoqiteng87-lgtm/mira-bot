@@ -1,12 +1,12 @@
 {
-  "has_pos": true,
+  "has_pos": false,
   "pos_type": "DIP",
   "ep": 7560566.0,
   "tp_p": 7659433.142857143,
   "sl_p": 7501245.714285715,
   "highest_p": 7560566.0,
   "cur_size": 0.337,
-  "pnl": 0.0,
+  "pnl": -19990.936285714197,
   "win": 0,
-  "loss": 0
+  "loss": 1
 }
