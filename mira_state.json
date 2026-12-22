@@ -1,11 +1,11 @@
 {
-  "has_pos": false,
-  "pos_type": "DIP",
-  "ep": 7523215.0,
-  "tp_p": 7629811.25,
-  "sl_p": 7459257.25,
-  "highest_p": 7523215.0,
-  "cur_size": 0.313,
+  "has_pos": true,
+  "pos_type": "BREAK",
+  "ep": 7477161.0,
+  "tp_p": 0.0,
+  "sl_p": 7337124.571428572,
+  "highest_p": 7477161.0,
+  "cur_size": 0.19,
   "pnl": 17457.009714285807,
   "win": 1,
   "loss": 1
