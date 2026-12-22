@@ -1,12 +1,12 @@
 {
-  "has_pos": true,
+  "has_pos": false,
   "pos_type": "BREAK",
   "ep": 7477161.0,
   "tp_p": 0.0,
   "sl_p": 7795854.285714285,
   "highest_p": 7987654.0,
   "cur_size": 0.19,
-  "pnl": 17457.009714285807,
-  "win": 1,
+  "pnl": 72443.76971428581,
+  "win": 2,
   "loss": 1
 }
